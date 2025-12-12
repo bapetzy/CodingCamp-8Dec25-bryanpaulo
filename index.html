@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Simple To-Do List</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>Daftar Kegiatan (To-Do List)</h1>
+
+        <form id="todo-form">
+            <input type="text" id="todo-input" placeholder="Masukkan kegiatan..." required>
+            <input type="date" id="todo-date" required>
+            <button type="submit">Tambah</button>
+        </form>
+
+        <div class="filter-controls">
+            <select id="filter-select">
+                <option value="all">Semua</option>
+                <option value="active">Aktif</option>
+                <option value="completed">Selesai</option>
+            </select>
+        </div>
+
+        <ul id="todo-list">
+            </ul>
+    </div>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
